@@ -25,7 +25,7 @@
 
 This is a heavy but powerful sword that does a lot of damage in exchange for reoil damage on the user.
 
-The recoil damage is based off your current health including Absorption health, with the less health you have the less recoil you will take. The recoil damage is true damage and can not be negated by any means, however you will not take knockback from it either and the recoil will not apply if the damage was blocked. The scale is 20% of your current health rounded up, the damage will change depending on if the user has strength or weakness, weakness will rdeuce the percentage by 10 while strength will increase it by 10.
+The recoil damage is based off your current health including Absorption health, with the less health you have the less recoil you will take. The recoil damage is true damage and can not be negated by any means, however you will not take knockback from it either and the recoil will not apply if the damage was blocked. The scale is 20% of your current health rounded up, the damage will change depending on if the user has strength or weakness, weakness will reduce the percentage by 10 while strength will increase it by 10.
 
 This item is immune to burning in lava/explosions and most other means of destroying items
 
