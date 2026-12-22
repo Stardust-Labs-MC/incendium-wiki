@@ -35,8 +35,17 @@ The Inferno derives its basic movement and attack behavior from a blaze, with mo
 | `knockback_resistance` | `0.6` | `+0.6` | `0` |
 | `attack_knockback` | `5 (vanilla max)` | `+5` | `0` |
 
-# Movement
-The Inferno moves faster on ground than a blaze and maintains longer horizontal airtime. 
+# Attacking
+
+The Inferno fight occurs in phases, maintaining core behavior, but progressing difficulty and complexity of attacks as health is lost
+
+## Phase 1
+
+Immediately after being summoned, the Inferno immediately begins the fight with a **Quad Laser**. 
+
+- This first one spins 25% slower than the rest to cushion difficulty for players new to the attack, while still establishing the fights fast pace. 
+
+It proceeds to its core attacking consisting of shooting, dashing, quad lasers, and ground pounding, listed below.
 
 ## Dash
 Its movement is most significantly defined by its **dash**, a short movement which can be used anytime while its not attacking.
@@ -47,21 +56,15 @@ Its movement is most significantly defined by its **dash**, a short movement whi
 - If further than 16 blocks from the altar center, it will perform a **dash angled towards the altar center**
 - Dashes occur in initation or throughout various other sequenced attacks, though none of the above occurences are allowed while those attacks are occuring
 
-# Attacking
 
-The Inferno fight occurs in phases, maintaining core behavior, but progressing difficulty and complexity of attacks as health is lost
-
-## Phase 1
-
-Immediately after being summoned, the Inferno immediately begins the fight with a **Quad Laser**. 
-- This first one spins 25% slower than the rest to cushion difficulty for players new to the attack, while still establishing the fights fast pace. 
-
-It proceeds to its core attacking consisting of shooting, dashing, quad lasers, and ground pounding, listed below.
-
-### Quad Laser
+## Quad Laser
 
 The Inferno shoots a set of 4 lasers from its spinning shield, dealing 20 (10 ![Full](../assets/sprites/full.png)) of damage if hit. 
+
 - The attack spins clockwise
+
 - The attack lasts 1.75 seconds
+
 - If a player is found above the Inferno during the attack, the Inferno will adjust and levitate the spinning lasers upwards to damage flying players.
+
 - In phase 2, it has a 75% chance of ending with a **Firestorm** attack
