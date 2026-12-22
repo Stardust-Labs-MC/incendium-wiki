@@ -24,7 +24,7 @@
 
 The **Hovering Inferno** is the challenging, flagship boss of Incendium, summoned by sacrificing an [Infernal Charm](https://stardust-labs-mc.github.io/incendium-wiki/items/infernal-charm/) at an [Infernal Altar](https://stardust-labs-mc.github.io/incendium-wiki/structures/infernal-altar/). The boss is multiphase, containing 2 primary attacking phases of both randomized, sequenced, and player responsive patterns.
 
-<img src="image.png" alt="alt text" width="400">
+<img src="../assets/screenshots/inferno1" alt="alt text" width="400">
 
 # Attributes
 The Inferno derives its basic behavior from a blaze, with modified attributes and movement that buff several stats.
@@ -54,5 +54,3 @@ Its movement is most significantly defined by its **dash**, a short movement whi
 The Inferno fight occurs in phases, maintaining core behavior, but progressing difficulty and complexity of attacks as health is lost
 
 ## Phase 1
-
-<img src="image.png" alt="alt text" width="500">
