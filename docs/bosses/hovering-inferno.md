@@ -56,5 +56,12 @@ The Inferno fight occurs in phases, maintaining core behavior, but progressing d
 Immediately after being summoned, the Inferno immediately begins the fight with a **Quad Laser**. 
 - This first one spins 25% slower than the rest to cushion difficulty for players new to the attack, while still establishing the fights fast pace. 
 
-It proceeds to its core attacking consisting of shooting, dashing, quad lasers, and ground pounding.
+It proceeds to its core attacking consisting of shooting, dashing, quad lasers, and ground pounding, listed below.
 
+### Quad Laser
+
+The Inferno shoots a set of 4 lasers from its spinning shield, dealing 20 (10 ![Full](../assets/sprites/full.png)) of damage if hit. 
+- The attack spins clockwise
+- The attack lasts 1.75 seconds
+- If a player is found above the Inferno during the attack, the Inferno will adjust and levitate the spinning lasers upwards to damage flying players.
+- In phase 2, it has a 75% chance of ending with a **Firestorm** attack
