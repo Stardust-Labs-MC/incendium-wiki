@@ -45,7 +45,7 @@ Immediately after being summoned, the Inferno immediately begins the fight with 
 
 - This first one spins 25% slower than the rest to cushion difficulty for players new to the attack, while still establishing the fights fast pace. 
 
-It proceeds to its core attacking consisting of shooting, dashing, quad lasers, and ground pounding, listed below.
+It proceeds to its core attacking consisting of shooting, dashing, quad lasers, fire bombs, and ground pounding, listed below.
 
 ## Dash
 Its movement is most significantly defined by its **dash**, a short movement which can be used anytime while its not attacking.
@@ -68,3 +68,13 @@ The Inferno shoots a set of 4 lasers from its spinning shield, dealing 20 (10 ![
 - If a player is found above the Inferno during the attack, the Inferno will adjust and levitate the spinning lasers upwards to damage flying players.
 
 - In phase 2, it has a 75% chance of ending with a **Firestorm** attack
+
+![Full](../assets/screenshots/inferno-quad-laser.png){width="680"}
+
+## Fire Bombs
+
+The Inferno dashes backwards from the player, and shoots 5 bombs consecutively in a ±40 degree spread in front of itself. Each bomb deals 16 (8 ![Full](../assets/sprites/full.png)) damage, exploding on impact with the player or with a thick wall. 
+
+- Each bomb is thrown 22 ticks after the previous, with this time decreasing to a more rapid 18 ticks in phase 2
+
+![Full](../assets/screenshots/inferno-bombs.png){width="680"}
