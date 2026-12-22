@@ -26,6 +26,7 @@ The **Hovering Inferno** is the challenging, flagship boss of Incendium, summone
 
 # Attributes
 The Inferno derives its basic behavior from a blaze, with modified attributes and movement that buff several stats.
+
 | **Attribute** | **Inferno** | **Percent Change** | **Vanilla Blaze** |
 |---|---|---|---|
 | `attack_damage` | `18` | `200.00%` | `6` |
