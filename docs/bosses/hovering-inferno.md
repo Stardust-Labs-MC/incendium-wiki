@@ -1,8 +1,6 @@
 
 # Description
 
-
-
 !!! tip inline end "Hovering Inferno"
 
     
@@ -24,7 +22,7 @@
 
 The **Hovering Inferno** is the challenging, flagship boss of Incendium, summoned by sacrificing an [Infernal Charm](https://stardust-labs-mc.github.io/incendium-wiki/items/infernal-charm/) at an [Infernal Altar](https://stardust-labs-mc.github.io/incendium-wiki/structures/infernal-altar/). The boss is multiphase, containing 2 primary attacking phases of both randomized, sequenced, and player responsive patterns.
 
-![alt text](../assets/screenshots/inferno1.png){width="400"}
+![alt text](../assets/screenshots/inferno1.png){width="600"}
 
 # Attributes
 The Inferno derives its basic behavior from a blaze, with modified attributes and movement that buff several stats.
@@ -37,10 +35,10 @@ The Inferno derives its basic behavior from a blaze, with modified attributes an
 | `knockback_resistance` | `0.6` | `+0.6` | `0` |
 | `attack_knockback` | `5 (vanilla max)` | `+5` | `0` |
 
-## Movement
+# Movement
 The Inferno moves faster on ground than a blaze and maintains longer horizontal airtime. 
 
-### Dash
+## Dash
 Its movement is most significantly defined by its **dash**, a short movement which can be used anytime while its not attacking.
 
 - Every tick, a **random dash** has a 1% chance of occuring.
