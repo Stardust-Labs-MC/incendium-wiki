@@ -25,7 +25,7 @@
 
 Dawnlight is a holy spear that launches spectral swords at foes that explode on impact
 
-Upon jabbing with the spear it will create a glowing sword that moves foward the direction you aim until it either hits a block/entity or after 8 blocks traveled then it explodes. The explosion does 3![Full](../assets/sprites/full.png){width="9"}'s of damage to entities in a 2.5 block range. This explosion gains extra damage based on the damage enchants of the users spear and works with specfic damage enchants like smite. The sword sent launched by the spear has a 6 second cooldown.
+Upon jabbing with the spear it will create a glowing sword that moves foward the direction you aim until it either hits a block/entity or after 8 blocks traveled then it explodes. The explosion does 3 1/2![Full](../assets/sprites/full.png){width="9"}'s of damage to entities in a 2.5 block range. This explosion gains extra damage based on the damage enchants of the users spear and works with specfic damage enchants like smite. The sword sent launched by the spear has a 6 second cooldown.
 
 This spear is not able to be used as a jousting weapon but it means this weapons can be used alongside other offhand items like shields, bows or food.
 
