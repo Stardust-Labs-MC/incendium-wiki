@@ -29,10 +29,11 @@ Upon jabbing with the spear it will create a glowing sword that moves foward the
 
 This spear is not able to be used as a jousting weapon but it means this weapons can be used alongside other offhand items like shields, bows or food.
 
-This weapon has synergy with the Item [Prismatica](../items/prismatica.md), if there is a Prismatic Sword charge ready then whenever you jab with the spear you will use on up and summon a Prismatic Sword and launch it towards the direction your facing. While holding both [Prismatica](../items/prismatica.md) and Dawnlight the Prismatic Sword charges for [Prismatica](../items/prismatica.md) will charge up at double the speed.
-
-
 This item is immune to burning in lava/explosions and most other means of destroying items
+
+## Synergy
+
+This weapon has synergy with the Item [Prismatica](../items/prismatica.md), if there is a Prismatic Sword charge ready then whenever you jab with the spear you will use on up and summon a Prismatic Sword and launch it towards the direction your facing. While holding both [Prismatica](../items/prismatica.md) and Dawnlight the Prismatic Sword charges for [Prismatica](../items/prismatica.md) will charge up at double the speed.
 
 ## Obtaining
 

@@ -28,10 +28,12 @@ The Daybreaker perform slashs and jabs in a 4 combo set, with the combo being 3 
     * 25% for one gold nugget
     * 5% for one gold ingot
 
+This item is immune to burning in lava/explosions and most other means of destroying items
+
+## Synergy
 
 This item has synergy with the Item [Prismatica](../items/prismatica.md), if there is a Prismatic Sword charge ready then whenever you lunge foward with the Daybreaker's jab then a sword will be summoned and will strike the area you lunged from.
 
-This item is immune to burning in lava/explosions and most other means of destroying items
 
 ## Obtaining
 

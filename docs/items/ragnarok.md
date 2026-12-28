@@ -31,6 +31,10 @@ If Raganrok hits a Creeper then the Creeper will become powered
 
 If Raganrok hits a mob while it's storming then the mob will be struck by lightning 
 
+This item is immune to burning in lava/explosions and most other means of destroying items
+
+## Synergy
+
 Ragnarok has synergy with the two items [Sentry's Wrath](../items/sentrys-wrath.md) and [Voltaic Trident](../items/voltaic-trident.md). 
 If Raganrok strikes the shot created by [Sentry's Wrath](../items/sentrys-wrath.md) then the shot will do three things: 
 
@@ -41,7 +45,6 @@ If Raganrok strikes the shot created by [Sentry's Wrath](../items/sentrys-wrath.
 If Raganrok strikes the Crystal created by [Voltaic Trident](../items/voltaic-trident.md) then the Voltaic Crystal will explode instantly and power up the Ragnarok Shot causing its max range to be boosted and it will create another Voltaic Crystal at the end of the shot.
 
 
-This item is immune to burning in lava/explosions and most other means of destroying items
 
 ## Obtaining
 
