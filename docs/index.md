@@ -3,7 +3,7 @@
 ![Home](assets/incendium-index-banner.png)
 
 !!! warning "Availability"
-    Incendium: Reignited is only available for 26.3!
+    Incendium: Reignited is only available for 26.3 and beyond!
 
 While the Stardust Labs Miraheze wiki is out of date and bloated, this exists as a temporary wiki to include all the details of the Incendium rewrite, also known as **Incendium: Reignited**.
 
