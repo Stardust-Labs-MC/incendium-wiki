@@ -10,7 +10,10 @@ While the Stardust Labs Miraheze wiki is out of date and bloated, this exists as
 Scroll below to see all the things Incendium has to offer.
 
 
--placeholder-
+Incendium has been rewritten from the ground up with overhauled performance and gameplay. Explore a reimagined Nether with new challenges to conquer and an enhancement to the original Incendium experience.
+
+- Improved performance, increased configurability, new and enhanced worldgen, reworked structures, redesigned items, and a reworked Hovering Inferno boss fight.
+- This update is not compatible with vanilla nethers or nethers previously using Incendium Legacy
 
 
 
