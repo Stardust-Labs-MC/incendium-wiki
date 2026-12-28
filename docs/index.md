@@ -5,16 +5,16 @@
 !!! warning "Availability"
     Incendium: Reignited is only available for 26.3 and beyond!
 
-While the Stardust Labs Miraheze wiki is out of date and bloated, this exists as a temporary wiki to include all the details of the Incendium rewrite, also known as **Incendium: Reignited**.
-
-Scroll below to see all the things Incendium has to offer.
-
 
 Incendium has been rewritten from the ground up with overhauled performance and gameplay. Explore a reimagined Nether with new challenges to conquer and an enhancement to the original Incendium experience.
 
 - Improved performance, increased configurability, new and enhanced worldgen, reworked structures, redesigned items, and a reworked Hovering Inferno boss fight.
 - This update is not compatible with vanilla nethers or nethers previously using Incendium Legacy
 
+
+While the Stardust Labs Miraheze wiki is out of date and bloated, this exists as a temporary wiki to include all the details of the Incendium rewrite, also known as **Incendium: Reignited**.
+
+Scroll below to see all the things Incendium has to offer.
 
 
 ## Biomes
