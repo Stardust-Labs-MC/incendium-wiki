@@ -23,7 +23,7 @@
 
 Voltaic Trident is mid range perma loyalty trident that creates Voltaic Crystals with a delayed explsion wherever thrown.
 
-The Voltaic Crystal will spawn if the thrown trident hits a mob or a block. This Voltaic Crystal will start small then grow large after a second. Upon growing they do 3 ![Full](../assets/sprites/full.png){width="9"}'s stalagmite damage and give slowness 2 for seconds. After growing large they will gather energy for roughly 6 seconds until lightning strikes the Voltaic Crystal and causing an explosion doing 9 ![Full](../assets/sprites/full.png){width="9"}'s of lightning based damage in a 4 block radius.
+The Voltaic Crystal will spawn if the thrown trident hits a mob or a block. This Voltaic Crystal will start small then grow large after a second. Upon growing they do 3 ![Full](../assets/sprites/full.png){width="9"}'s of stalagmite damage and give slowness 2 for seconds. After growing large they will gather energy for roughly 6 seconds until lightning strikes the Voltaic Crystal and causing an explosion doing 9 ![Full](../assets/sprites/full.png){width="9"}'s of lightning based damage in a 4 block radius.
 
 Damage from melee attacks from the Voltaic Trident are lightning based
 
