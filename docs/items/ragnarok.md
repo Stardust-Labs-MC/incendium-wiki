@@ -13,7 +13,7 @@
     __Base Item:__  Bow  
     __Durability:__  384  
     __Projectile Damage:__  Up to 18 (![Full](../assets/sprites/full.png){width="9"} x 9)  
-    __Charge Time:__  2s  
+    __Charge Time:__  Up to 5s  
     > ``` mcf title="Give Item Command"
       function incendium:admin/give/ragnarok
       ```
