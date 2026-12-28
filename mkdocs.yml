@@ -3,8 +3,8 @@ site_name: Incendium Reignited Wiki
 site_description: Temporary wiki for the Incedium Reignited update
 site_url: https://stardust-labs-mc.github.io/incendium-wiki/
 
-repo_url: https://github.com/Stardust-Labs-MC/Incendium
-repo_name: Stardust-Labs-MC/Incendium
+repo_url: https://github.com/Stardust-Labs-MC/Incendium-Reignited
+repo_name: Stardust-Labs-MC/Incendium-Reignited
 
 edit_uri: edit/main/docs/
 
@@ -88,6 +88,7 @@ nav:
       - Warping Witherblade: items/warping-witherblade.md
       - Blazing Hatchet: items/blazing-hatchet.md
       - Dawnlight: items/dawnlight.md
+      - Ragnarok: items/ragnarok.md
       - Firestorm: items/firestorm.md
       - Scout's Battle Helm: items/scouts-battle-helm.md
       - Infernal Wings: items/infernal-wings.md

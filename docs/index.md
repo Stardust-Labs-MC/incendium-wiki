@@ -90,7 +90,7 @@ Here is a list of all custom items added by Incendium.
 
     ---
 
-    - [Ragnarok](items/ragnarok.md)
+    - [Ragnarok](items/ragnarok.md) ![Sprite](assets/sprites/items/ragnarok/ragnarok.png){width="24"}
     - [Trailblazer](items/trailblazer.md)
     - [Sentrys Wrath](items/sentrys-wrath.md)
     - [Holy Wrath](items/holy-wrath.md)

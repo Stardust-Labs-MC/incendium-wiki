@@ -7,13 +7,12 @@
         ![Ragnarok](../assets/items/ragnarok.png){.center}
 
     === "Charging Sprite"
-        ![Ragnarok](../assets/items/ragnarok_charging.png){.center}    
+        ![Ragnarok](../assets/items/ragnarok_animated.gif){.center}    
     
 
     __Base Item:__  Bow  
     __Durability:__  384  
-    __Projectile Damage:__  Up to 17 (![Full](../assets/sprites/full.png){width="9"} x 8.5)  
-    __Ammo:__  Spectral Arrows  
+    __Projectile Damage:__  Up to 18 (![Full](../assets/sprites/full.png){width="9"} x 9)  
     __Charge Time:__  2s  
     > ``` mcf title="Give Item Command"
       function incendium:admin/give/ragnarok
@@ -22,8 +21,17 @@
 
 ## Description
 
-Ragnarok is a 
+Ragnarok fires a short to mid range single peircing shot with with arcing lightning branches which grows depending on how much you charge it. The more you charge the shot before firing the longer and stronger the shot becomes. The max charge takes 5 seconds to reach. The max shot reaches roughly 32 blocks and does 9 ![Full](../assets/sprites/full.png){width="9"}'s of damage. This minimum this attack can do is 2 ![Full](../assets/sprites/full.png){width="9"}'s on lower charges. On top of this damage if Ragnarok is enchanted with Power then it will add 1 ![Half](../assets/sprites/half.png){width="9"} of damage per level of Power. 
 
+Raganrok can work with any arrow type but if the arrow is spectral then the hit enemies will glow
+
+At max charge Raganrok will summon lightning at and block it strikes
+
+If Raganrok hits a Creeper then the Creeper will become powered
+
+If Raganrok hits a mob while it's storming then the mob will be struck by lightning 
+
+Raganrok has synergy with the two items [Sentry's Wrath](../items/sentrys-wrath.md) and [Voltaic Trident](../items/voltaic-trident.md). If Raganrok strikes the shot created by [Sentry's Wrath](../items/sentrys-wrath.md) the the shot will do three things (1.it will have it's timer before exploding reset, 2.It will be redirected in the direction of the Ragnarok Shot, 3. The [Sentry's Wrath](../items/sentrys-wrath.md) shot will become faster). If Raganrok strikes the Crystal created by [Voltaic Trident](../items/voltaic-trident.md) then the Voltaic Crystal will explode instantly and power up the Ragnarok Shot causing its max range to be boosted and it will create another Voltaic Crystal at the end of the shot.
 
 This item is immune to burning in lava/explosions and most other means of destroying items
 
@@ -35,4 +43,4 @@ The Daybreaker can be found in the basement of the [Sanctum](../structures/sanct
 ## Modifications
 This item can be renamed without losing its effect, but it will lose its font color. This can be restored by reseting it's name at an anvil. It can also be grindstoned safely
 
-The Ragnarok works with some crossbow enchantments except piercing and multishot and can not be enchanted directly, you must combine enchant books in order to add any enchants
+The Ragnarok works with some bow enchantments except Infinity, Punch, Flame and Alchemist's Touch and can not be enchanted directly, you must combine enchant books in order to add any enchants
