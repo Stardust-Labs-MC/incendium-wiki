@@ -84,7 +84,7 @@ Here is a list of all custom items added by Incendium.
     - [Withersbane](items/withersbane.md)
     - [Dawnlight](items/dawnlight.md) ![Sprite](assets/sprites/items/dawnlight/dawnlight_item.png){width="24"}
     - [Blazing Hatchet](items/blazing-hatchet.md) ![Sprite](assets/sprites/items/blazing.png){width="24"}
-    - [Voltaic Trident](items/voltaic-trident.md)
+    - [Voltaic Trident](items/voltaic-trident.md) ![Sprite](assets/sprites/items/voltaic.png){width="24"}
     - [Permafrost Pike](items/permafrost-pike.md) ![Sprite](assets/sprites/items/chilling/chilling_small.png){width="24"}
     - [Cake Batter](items/cake-batter.md)
     - [Piglin Slayer](items/piglin-slayer.md)
