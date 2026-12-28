@@ -31,7 +31,7 @@ If Raganrok hits a Creeper then the Creeper will become powered
 
 If Raganrok hits a mob while it's storming then the mob will be struck by lightning 
 
-Raganrok has synergy with the two items [Sentry's Wrath](../items/sentrys-wrath.md) and [Voltaic Trident](../items/voltaic-trident.md). 
+Ragnarok has synergy with the two items [Sentry's Wrath](../items/sentrys-wrath.md) and [Voltaic Trident](../items/voltaic-trident.md). 
 If Raganrok strikes the shot created by [Sentry's Wrath](../items/sentrys-wrath.md) then the shot will do three things: 
 
 - It will have it's timer before exploding reset
