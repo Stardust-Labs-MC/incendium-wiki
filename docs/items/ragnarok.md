@@ -33,13 +33,13 @@ If Raganrok hits a mob while it's storming then the mob will be struck by lightn
 
 Raganrok has synergy with the two items [Sentry's Wrath](../items/sentrys-wrath.md) and [Voltaic Trident](../items/voltaic-trident.md)
 
-1. If Raganrok strikes the shot created by [Sentry's Wrath](../items/sentrys-wrath.md) then the shot will do three things: 
+- If Raganrok strikes the shot created by [Sentry's Wrath](../items/sentrys-wrath.md) then the shot will do three things: 
 
-   - It will have it's timer before exploding reset
-   - It will be redirected in the direction of the Ragnarok Shot
-   - The [Sentry's Wrath](../items/sentrys-wrath.md) shot will become faster
+   1. It will have it's timer before exploding reset
+   2. It will be redirected in the direction of the Ragnarok Shot
+   3. The [Sentry's Wrath](../items/sentrys-wrath.md) shot will become faster
 
-2. If Raganrok strikes the Crystal created by [Voltaic Trident](../items/voltaic-trident.md) then the Voltaic Crystal will explode instantly and power up the Ragnarok Shot causing its max range to be boosted and it will create another Voltaic Crystal at the end of the shot.
+- If Raganrok strikes the Crystal created by [Voltaic Trident](../items/voltaic-trident.md) then the Voltaic Crystal will explode instantly and power up the Ragnarok Shot causing its max range to be boosted and it will create another Voltaic Crystal at the end of the shot.
 
 
 This item is immune to burning in lava/explosions and most other means of destroying items
