@@ -21,7 +21,7 @@
 
 ## Description
 
-Ragnarok fires a short to mid range single peircing shot with with arcing lightning branches which grows depending on how much you charge it. The more you charge the shot before firing the longer and stronger the shot becomes. The max charge takes 5 seconds to reach. The max shot reaches roughly 32 blocks and does 9 ![Full](../assets/sprites/full.png){width="9"}'s of damage. This minimum this attack can do is 2 ![Full](../assets/sprites/full.png){width="9"}'s on lower charges. On top of this damage if Ragnarok is enchanted with Power then it will add 1 ![Half](../assets/sprites/half.png){width="9"} of damage per level of Power. 
+Ragnarok fires a short to mid range single peircing shot with with arcing lightning branches which grows depending on how much you charge it. The more you charge the shot before firing the longer and stronger the shot becomes. The max charge takes 5 seconds to reach. The max shot reaches roughly 32 blocks and does 9 ![Full](../assets/sprites/full.png){width="9"}'s of lightning based damage. This minimum this attack can do is 2 ![Full](../assets/sprites/full.png){width="9"}'s of lightning based damage on lower charges. On top of this damage if Ragnarok is enchanted with Power then it will add 1 ![Half](../assets/sprites/half.png){width="9"} of damage per level of Power. 
 
 Raganrok can work with any arrow type but if the arrow is spectral then the hit enemies will glow
 

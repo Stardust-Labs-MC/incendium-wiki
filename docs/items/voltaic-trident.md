@@ -14,6 +14,7 @@
     __Durability:__  250  
     __Attack Damage:__  8 (![Full](../assets/sprites/full.png){width="9"} x 4) - 9 (![Full](../assets/sprites/full.png){width="9"} x 4.5)  
     __Attack Speed:__  1.1  
+    __Cooldown:__  2.5s  
     > ``` mcf title="Give Item Command"
       function incendium:admin/give/voltaic_trident
       ```
