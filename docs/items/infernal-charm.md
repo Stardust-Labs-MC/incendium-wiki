@@ -22,7 +22,7 @@ Depending on where the Infernal Charm is used changes what it does. If used with
 ## Obtaining
 
 The Infernal Charm is crafted by surronding a Nether Star with 8 Blaze Powder in a crafting grid.
-![Recipe](assets/infernal_charm_recipe.png).
+![Recipe](../assets/infernal_charm_recipe.png).
 
 The Recipe for Infernal Charm can be unlocked via crafting one or by Interacting with the Lecturn in the middle of an [Infernal Altar](../structures/infernal-altar.md).
 
