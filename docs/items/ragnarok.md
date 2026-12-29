@@ -48,7 +48,7 @@ If Raganrok strikes the Crystal created by [Voltaic Trident](../items/voltaic-tr
 
 ## Obtaining
 
-The Daybreaker can be found in the basement of the [Sanctum](../structures/sanctum.md) at dropped from a [Sanctum Illusionist](../mobs/sanctum-illusionist.md) who is holding it.
+The Raganrok can be found in the basement of the [Sanctum](../structures/sanctum.md) at dropped from a [Sanctum Illusionist](../mobs/sanctum-illusionist.md) who is holding it.
 
 
 ## Modifications
