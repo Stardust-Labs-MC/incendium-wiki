@@ -54,4 +54,4 @@ The Daybreaker can be found in the basement of the [Sanctum](../structures/sanct
 ## Modifications
 This item can be renamed without losing its effect, but it will lose its font color. This can be restored by reseting it's name at an anvil. It can also be grindstoned safely
 
-The Ragnarok works with some bow enchantments except Infinity, Punch, Flame and Alchemist's Touch and can not be enchanted directly, you must combine enchant books in order to add any enchants
+The Ragnarok works with some bow enchantments except Infinity, Punch, Flame, and [Alchemist's Touch](../enchants/alchemist-touch.md) and can not be enchanted directly, you must combine enchant books in order to add any enchants

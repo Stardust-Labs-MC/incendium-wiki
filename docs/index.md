@@ -95,7 +95,7 @@ Here is a list of all custom items added by Incendium.
 
     - [Ragnarok](items/ragnarok.md) ![Sprite](assets/sprites/items/ragnarok/ragnarok.png){width="24"}
     - [Trailblazer](items/trailblazer.md)
-    - [Sentrys Wrath](items/sentrys-wrath.md)
+    - [Sentrys Wrath](items/sentrys-wrath.md) ![Sprite](assets/sprites/items/sentrys_wrath/sentrys_wrath.png){width="24"}
     - [Holy Wrath](items/holy-wrath.md)
     - [Firestorm](items/firestorm.md) ![Sprite](assets/sprites/items/firestorm/firestorm.png){width="24"}
     - [Multiplex](items/multiplex.md)
@@ -141,6 +141,14 @@ Here is a list of all custom items added by Incendium.
 
     - [Collectable Banners](items/custom-banners.md)
     - [Dev Heads](items/dev-heads.md)
+  
+-   __Enchantments__
+
+    ---
+
+    - [Poison Protection](enchants/poison-protection.md)
+    - [Alchemist's Touch](enchants/alchemist-touch.md)
+
 
 </div>
 
