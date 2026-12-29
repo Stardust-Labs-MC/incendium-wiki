@@ -53,4 +53,4 @@ The Sentry's wrath can be found in a special room with a copper mechanism and ca
 ## Modifications
 This item can be renamed without losing its effect, but it will lose its font color. This can be restored by reseting it's name at an anvil. It can also be grindstoned safely
 
-The Firestorm works with some crossbow enchantments except piercing, multishot, and [Alchemist's Touch](../enchants/alchemist-touch.md) and can not be enchanted directly, you must combine enchant books in order to add any enchants
+The Sentry's wrath works with some crossbow enchantments except piercing, multishot, and [Alchemist's Touch](../enchants/alchemist-touch.md) and can not be enchanted directly, you must combine enchant books in order to add any enchants
