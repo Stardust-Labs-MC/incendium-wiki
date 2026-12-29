@@ -4,7 +4,7 @@
 !!! tip inline end "Sentry's Wrath"
 
     === "Base Sprite"
-        ![Sentry's Wrath](../assets/items/sentrys_wrath.png){.center}
+        ![Sentry's Wrath](../assets/items/sentrys_wrath_base.png){.center}
 
     === "Loaded Sprite"
         ![Sentry's Wrath](../assets/items/sentrys_wrath_arrow.png){.center}    
