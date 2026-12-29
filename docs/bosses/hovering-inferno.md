@@ -20,7 +20,7 @@
       function incendium:admin/summon/hovering_inferno
       ```
 
-The **Hovering Inferno** is the challenging, flagship boss of Incendium, summoned by sacrificing an [Infernal Charm](https://stardust-labs-mc.github.io/incendium-wiki/items/infernal-charm/) at an [Infernal Altar](https://stardust-labs-mc.github.io/incendium-wiki/structures/infernal-altar/). The boss is multiphase, containing 2 primary attacking phases of both randomized, sequenced, and player responsive patterns.
+The **Hovering Inferno** is the challenging, flagship boss of Incendium, summoned by sacrificing an [Infernal Charm](../items/infernal-charm.md) at an [Infernal Altar](../structures/infernal-altar.md). The boss is multiphase, containing 2 primary attacking phases of both randomized, sequenced, and player responsive patterns.
 
 ![alt text](../assets/screenshots/inferno1.png){width="680"}
 
