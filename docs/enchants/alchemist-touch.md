@@ -14,10 +14,12 @@
 ## Description
 
 Alchemist's Touch takes the effects currently inflicting the user and applies them to arrows fired by the weapon enchanted. Higher levels of this enchant increases the time of the effects applied to the arrow.
+
 Time per Level:
-1. 5 seconds
-2. 10 seconds
-3. 15 seconds
+
+1.  5 seconds
+2.  10 seconds
+3.  15 seconds
 
 ## Application
 
