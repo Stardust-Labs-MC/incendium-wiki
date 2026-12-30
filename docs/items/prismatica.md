@@ -36,7 +36,7 @@ This item can be repaired using Diamond Tool Materials (Diamonds by default)
 
 This item is immune to burning in lava/explosions and most other means of destroying items
 
-# Synergy
+## Synergy
 
 Prismatica has synergy with the following 4 items:
 

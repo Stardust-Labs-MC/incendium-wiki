@@ -98,6 +98,7 @@ nav:
       - Radiation Shield: items/radiation-shield.md
       - Prismatica: items/prismatica.md
       - Trailblazer: items/trailblazer.md
+      - Hazmat Suit: items/hazmat-armor.md
       - Scout's Battle Helm: items/scouts-battle-helm.md
       - Infernal Wings: items/infernal-wings.md
       - Hefty Pickaxe: items/hefty-pickaxe.md
@@ -112,4 +113,7 @@ nav:
   - Bosses:
       - Hovering Inferno: bosses/hovering-inferno.md
       - Warped Wither: bosses/warped-wither.md
+  - Enchantments:
+      - Poison Protection: enchants/poison-protection.md
+
 

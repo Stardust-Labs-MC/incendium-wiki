@@ -124,7 +124,7 @@ Here is a list of all custom items added by Incendium.
 
     - [Scout's Battle Helm](items/scouts-battle-helm.md) ![Sprite](assets/sprites/items/scouts.png){width="24"}
     - [Infernal Wings](items/infernal-wings.md) ![Sprite](assets/sprites/items/infernal_elytra.png){width="24"}
-    - [Hazmat Armor](items/hazmat-armor.md)
+    - [Hazmat Armor](items/hazmat-armor.md) ![Sprite](assets/items/hazmat_suit.png){width="12"}
 
 -   __Consumables__
 
@@ -146,8 +146,9 @@ Here is a list of all custom items added by Incendium.
 
     ---
 
-    - [Poison Protection](enchants/poison-protection.md)
-    - [Alchemist's Touch](enchants/alchemist-touch.md)
+    - [Poison Protection](enchants/poison-protection.md) ![Sprite](assets/sprites/enchanted_book.png){width="24"}
+    - [Alchemist's Touch](enchants/alchemist-touch.md) ![Sprite](assets/sprites/enchanted_book.png){width="24"}
+    - [Pork Cleaver](enchants/pork-cleaver.md) ![Sprite](assets/sprites/enchanted_book.png){width="24"}
 
 
 </div>
