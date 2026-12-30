@@ -40,13 +40,13 @@ This item is immune to burning in lava/explosions and most other means of destro
 
 Prismatica has synergy with the following 4 items:
 
-- [Dawnlight](../items/dawnlight.md): While holding [Dawnlight](../items/dawnlight.md) Prismatic Swords will charge up 1.5x faster. When jabing with the [Dawnlight](../items/dawnlight.md) it will use up a Prismatic Sword charge to summon a Prismatic Sword to fly roughly 5 blocks foward the direction you aimed.
+- [__Dawnlight__](../items/dawnlight.md): While holding [Dawnlight](../items/dawnlight.md) Prismatic Swords will charge up 1.5x faster. When jabing with the [Dawnlight](../items/dawnlight.md) it will use up a Prismatic Sword charge to summon a Prismatic Sword to fly roughly 5 blocks foward the direction you aimed.
   
-- [Daybreaker](../items/daybreaker.md): If there is a Prismatic Sword charge ready then when you lunge using the third hit of the [Daybreaker](../items/daybreaker.md) combo a Prismatic Sword will fall onto the area you lunged from.
+- [__Daybreaker__](../items/daybreaker.md): If there is a Prismatic Sword charge ready then when you lunge using the third hit of the [Daybreaker](../items/daybreaker.md) combo a Prismatic Sword will fall onto the area you lunged from.
   
-- [Holy Wrath](../items/holy-wrath.md): If there is a Prismatic Sword charge ready then there is a chance they will be consumed and fly towards the area of any cluster explosions caused by [Holy Wrath](../items/holy-wrath.md).
+- [__Holy Wrath__](../items/holy-wrath.md): If there is a Prismatic Sword charge ready then there is a chance they will be consumed and fly towards the area of any cluster explosions caused by [Holy Wrath](../items/holy-wrath.md).
 
-- [Withersbane](../items/withersbane.md): If there is a Prismatic Sword charge ready then there is a chance they will be consumed and fly towards nearby [Withersbane](../items/withersbane.md) targets. And if the [Withersbane](../items/withersbane.md) targets are under the Holy Blessing then the chance increases.
+- [__Withersbane__](../items/withersbane.md): If there is a Prismatic Sword charge ready then there is a chance they will be consumed and fly towards nearby [Withersbane](../items/withersbane.md) targets. And if the [Withersbane](../items/withersbane.md) targets are under the Holy Blessing then the chance increases.
 
 ## Obtaining
 
