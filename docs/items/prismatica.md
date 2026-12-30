@@ -1,30 +1,19 @@
 
 
 
-!!! tip inline end "Prismatica (Variant 1)"
+!!! tip inline end "Prismatica"
 
     
-    === "Held Sprite"
+    === "Held Sprite (Variant 1)"
         ![Prismatica](../assets/items/prismatica1.png){.center}
 
-    === "Animated Sprite"
+    === "Animated Sprite (Variant 1)"
         ![Prismatica](../assets/items/prismatica_animated1.gif){.center}
 
-    __Base Item:__     Shield  
-    __Durability:__  1021  
-    __Disabled Cooldown Scale:__  1.75  
-    __Armor Toughness:__  -0.1  
-    > ``` mcf title="Give Item Command"
-      function incendium:admin/give/prismatic_shield
-      ```
-
-!!! tip inline end "Prismatica (Variant 2)"
-
-    
-    === "Held Sprite"
+    === "Held Sprite (Variant 2)"
         ![Prismatica](../assets/items/prismatica2.png){.center}
 
-    === "Animated Sprite"
+    === "Animated Sprite (Variant 2)"
         ![Prismatica](../assets/items/prismatica_animated2.gif){.center}
 
     __Base Item:__     Shield  
@@ -40,8 +29,8 @@
 
 Prismatics is an ancient heroic shield with the ability to smite entities with Prismatic Swords held within it's endless vault that attacks you while you counter. Two versions of Prismatica exists, with only cosmetic differences.
 
-When holding Prismatica you will slowly charge Prismatic Swords as indicated by a GUI above your hotbar, they charge up at a rate of 7.5 seconds per Prismatic Sword and you can hold up to 5 at one time. Upon blocking if there is a Prismatic Sword charge ready and the target that you blocked is withen 25 blocks a charge will be used up and summon a Prismatic Sword above you. The Prismatic Swords have the appearence of Iron Swords with a multicolered golwing effect, once summoned this sword will track onto the position the target was at and fly towards it. Once they reach their destination they will explode into light and do 7 explosion based damage to entities in a 1.85 block radius along with giving them Glowing for 10 seconds.
-![Prismatica](../assets/prismatica_gui.png){.center}
+When holding Prismatica you will slowly charge Prismatic Swords as indicated by a GUI above your hotbar![Prismatica](../assets/prismatica_gui.png){width="40"}, they charge up at a rate of 7.5 seconds per Prismatic Sword and you can hold up to 5 at one time. Upon blocking if there is a Prismatic Sword charge ready and the target that you blocked is withen 25 blocks a charge will be used up and summon a Prismatic Sword above you. The Prismatic Swords have the appearence of Iron Swords with a multicolered golwing effect, once summoned this sword will track onto the position the target was at and fly towards it. Once they reach their destination they will explode into light and do 7 explosion based damage to entities in a 1.85 block radius along with giving them Glowing for 10 seconds.
+
 
 This item can be repaired using Diamond Tool Materials (Diamonds by default)
 
