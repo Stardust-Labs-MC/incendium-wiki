@@ -24,7 +24,7 @@
         function incendium:admin/give/hazmat_chest
         ```
     === "Leggings"
-        ![Hazmat Helmet](../assets/items/hazmat_leggings.png){.center}
+        ![Hazmat Helmet](../assets/items/hazmat_legs.png){.center}
 
         __Base Item:__  Leather Leggings  
         __Durability:__  165  
