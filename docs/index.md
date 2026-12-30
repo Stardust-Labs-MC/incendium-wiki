@@ -105,7 +105,7 @@ Here is a list of all custom items added by Incendium.
 
     ---
 
-    - [Radiation Shield](items/radiation-shield.md) ![Sprite](assets/items/radiation_shield.png){width="24"}
+    - [Radiation Shield](items/radiation-shield.md) ![Sprite](assets/items/radiation_shield.png){width="12"}
     - [Prismatica](items/prismatica.md)
 
 -   __Tools__
