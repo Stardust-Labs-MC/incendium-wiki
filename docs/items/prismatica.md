@@ -7,13 +7,13 @@
     === "Prismatica (Variant 1)"
         ![Prismatica](../assets/items/prismatica1.png){.center}
 
-    === "Animated Prismatica (Variant 1)"
+    === "Animated (Variant 1)"
         ![Prismatica](../assets/items/prismatica_animated1.gif){.center}
 
     === "Prismatica (Variant 2)"
         ![Prismatica](../assets/items/prismatica2.png){.center}
 
-    === "Animated Prismatica (Variant 2)"
+    === "Animated (Variant 2)"
         ![Prismatica](../assets/items/prismatica_animated2.gif){.center}
 
     __Base Item:__     Shield  
