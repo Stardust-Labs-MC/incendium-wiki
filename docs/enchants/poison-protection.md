@@ -7,6 +7,7 @@
 
 
     __Applied Items:__  Armor  
+    __Max Level:__  1  
 
 
 
@@ -20,7 +21,7 @@ Can be added to any Armor piece normally enchantable
 
 ## Obtaining
 
-The Hazmat Suit can be found very rarely in Oxidized Copper Chests in the [Reactor](../structures/nether-reactor.md) or always on pieces of the [Hazmat Suit](../items/hazmat-armor.md)
+The Poison Protection Enchantment Book can be found very rarely in Oxidized Copper Chests in the [Reactor](../structures/nether-reactor.md) or always on pieces of the [Hazmat Suit](../items/hazmat-armor.md)
 
 
 
