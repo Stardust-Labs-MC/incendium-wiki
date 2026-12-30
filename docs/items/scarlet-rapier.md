@@ -28,7 +28,7 @@ When ever you strike an enemy with this blade, there is a 10% chance of the swor
 
 An improved version of the vamperic effect will also occur whenever an enemy is slain giving the user regeration 2 for 4 seconds and a 50% chance for intant health 1 to be applied.
 
-The Rapier also has a parry ability, by the blocking with the Rapier you will have a half second window to block an attack. Blocking an attack during this window gives the vamperic effect to the user and the parry goes on cooldown for  for 3 seconds. If the user holds the parry past the window of use then the parry will fail and you won't be able to try again for 3 seconds.
+The Rapier also has a parry ability, by the blocking with the Rapier you will have a half second window to block an attack. Blocking an attack during this window gives the vamperic effect to the user and the parry goes on cooldown for for 3 seconds. If the user holds the parry past the window of use then the parry will fail and you won't be able to try again for 3 seconds. Cooldowns from this item are shared with Incendiums other blockable abilites
 
 This item is immune to burning in lava/explosions and most other means of destroying items
 
