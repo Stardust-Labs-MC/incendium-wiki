@@ -81,7 +81,7 @@ Here is a list of all custom items added by Incendium.
     - [Scarlet Rapier](items/scarlet-rapier.md) ![Sprite](assets/sprites/items/scarlet.png){width="24"}
     - [Warping Witherblade](items/warping-witherblade.md) ![Sprite](assets/sprites/items/witherblade.png){width="24"}
     - [Daybreaker](items/daybreaker.md) ![Sprite](assets/sprites/items/daybreaker.png){width="24"}
-    - [Withersbane](items/withersbane.md)
+    - [Withersbane](items/withersbane.md) ![Sprite](assets/sprites/items/withersbane.png){width="24"}
     - [Dawnlight](items/dawnlight.md) ![Sprite](assets/sprites/items/dawnlight/dawnlight_item.png){width="24"}
     - [Blazing Hatchet](items/blazing-hatchet.md) ![Sprite](assets/sprites/items/blazing.png){width="24"}
     - [Voltaic Trident](items/voltaic-trident.md) ![Sprite](assets/sprites/items/voltaic.png){width="24"}
