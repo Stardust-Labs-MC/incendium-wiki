@@ -98,7 +98,7 @@ Here is a list of all custom items added by Incendium.
     - [Sentrys Wrath](items/sentrys-wrath.md) ![Sprite](assets/sprites/items/sentrys_wrath/sentrys_wrath.png){width="24"}
     - [Holy Wrath](items/holy-wrath.md)
     - [Firestorm](items/firestorm.md) ![Sprite](assets/sprites/items/firestorm/firestorm.png){width="24"}
-    - [Multiplex](items/multiplex.md)
+    - [Multiplex](items/multiplex.md) ![Sprite](assets/sprites/items/multiplex/multiplex.png){width="24"}
     - [Spites Echo](items/spites-echo.md)
 
 -   __Shields__
