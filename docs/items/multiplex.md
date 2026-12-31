@@ -7,7 +7,7 @@
         ![Multiplex](../assets/items/multiplex.png){.center}
 
     === "Loaded Sprite"
-        ![Multiplex](../assets/items/multiplex_arrow.png){.center}    
+        ![Multiplex](../assets/items/multiplex_loaded.png){.center}    
     
 
     __Base Item:__     Crossbow  
