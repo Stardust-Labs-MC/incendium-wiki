@@ -19,7 +19,9 @@
 
 ## Description
 
-An ancient blade to smite the impurity from the Nether made by Piglins during their war with the Wither Skeletons to fell them in hoards. Witherbane does 3 ![Full](../assets/sprites/full.png){width="9"}'s extra damage to Withersbane targets and hitting and them will inflict them and some random Withersbane targets nearby with the Bane Curse. Withersbane targets include:
+An ancient blade to smite the impurity from the Nether made by Piglins during their war with the Wither Skeletons to fell them in hoards. Witherbane does 3 ![Full](../assets/sprites/full.png){width="9"}'s extra damage to Withersbane targets and hitting and them will inflict them and some random Withersbane targets nearby with the Bane Curse. 
+Withersbane targets include:
+
 - Skeletons
 - Wither Skeletons
 - Bogged
@@ -46,6 +48,7 @@ The Withersbane is dropped by [Piglin Knight Captains](../mobs/castle-knight-cap
 
 
 ## Modifications
+
 This item can be renamed without losing its effect, but it will lose its font color. This can be restored by reseting it's name at an anvil. It can also be grindstoned safely
 
 The Greatsword of sacrifice works with any sword enchantment but can not be enchanted directly, you must combine enchant books in order to add any enchants

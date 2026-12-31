@@ -86,7 +86,7 @@ Here is a list of all custom items added by Incendium.
     - [Blazing Hatchet](items/blazing-hatchet.md) ![Sprite](assets/sprites/items/blazing.png){width="24"}
     - [Voltaic Trident](items/voltaic-trident.md) ![Sprite](assets/sprites/items/voltaic.png){width="24"}
     - [Permafrost Pike](items/permafrost-pike.md) ![Sprite](assets/sprites/items/chilling/chilling_small.png){width="24"}
-    - [Cake Batter](items/cake-batter.md)
+    - [Cake Batter](items/cake-batter.md) ![Sprite](assets/sprites/items/cake_batter.png){width="24"}
     - [Piglin Slayer](items/piglin-slayer.md) ![Sprite](assets/sprites/items/piglin_slayer.png){width="24"}
     
 -   __Ranged Weapons__
