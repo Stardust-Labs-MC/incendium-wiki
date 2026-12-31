@@ -39,6 +39,7 @@ The Infernal Wings are upgraded from Tattered Infernal Wings which are obtained 
 The Tattered Infernal Wings are the item you obtain before being combined with an Elytra to create the Infernal Wings. They are exactly the same as the Infernal Wings except you can't fly with them. They can be worn and provide their stats. 
 
 ## Modifications
+
 This item can be renamed without losing its effect, but it will lose its font color. This can be restored by reseting it's name at an anvil. It can also be grindstoned safely
 
 The Infernal Wings works with any elytra enchantment
