@@ -30,7 +30,7 @@ This item is immune to burning in lava/explosions and most other means of destro
 ## Obtaining
 
 The Multiplex can be found at the top of an archery themed tower in the [Forbidden castle](../structures/forbidden-castle.md).
-![Picture](../assets/multiplex_location.png){width="260"}
+![Picture](../assets/multiplex_location.png){width="320"}
 
 ## Modifications
 
